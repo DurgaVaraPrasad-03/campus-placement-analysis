@@ -77,24 +77,19 @@ DAX measures used: Total Students, Placed Students, Placement Rate %, Avg Salary
 ## How to reproduce
 1. Download the Campus Recruitment CSV from Kaggle.
 2. Create a MySQL database and import the CSV into a table named `campus_raw` using the Table Data Import Wizard.
-3. Run `sql/01_cleaning.sql` to create the `students`, `academics` and `placements` tables.
-4. Run `sql/02_analysis.sql` for the analysis queries.
-5. Open `powerbi/Campus_Placement_Dashboard.pbix` in Power BI Desktop. If the data source path breaks, re-point it to your exported CSV or MySQL database.
+3. Run `01_cleaning.sql` to create the `students`, `academics` and `placements` tables.
+4. Run `02_analysis.sql` for the analysis queries.
+5. Open `Campus_Placement_Dashboard.pbix` in Power BI Desktop. If the data source path breaks, re-point it to your exported CSV or MySQL database.
 
 ## Repository structure
-```
 campus-placement-analysis/
 ├── README.md
-├── sql/
-│   ├── 01_cleaning.sql
-│   └── 02_analysis.sql
-├── powerbi/
-│   └── Campus_Placement_Dashboard.pbix
-└── screenshots/
-    ├── 01_overview.png
-    ├── 02_student_profile.png
-    └── 03_salary.png
-```
+├── 01_cleaning.sql
+├── 02_analysis.sql
+├── Campus_Placement_Dashboard.pbix
+├── 01_overview.png.png
+├── 02_Studentprofile.png.png
+└── 03_Salary.png.png
 
 ## Author
 Gandikota Durga Vara Prasad
