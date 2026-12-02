@@ -55,9 +55,9 @@ Queries in `sql/02_analysis.sql` cover:
 DAX measures used: Total Students, Placed Students, Placement Rate %, Avg Salary, Median Salary, plus a calculated MBA Band column.
 
 ### Screenshots
-![Overview](01_overview.png)
-![Student Profile](02_studentprofile.png)
-![Salary](03_Salary.png)
+![Overview](01_overview.png.png)
+![Student Profile](02_Studentprofile.png.png)
+![Salary](03_Salary.png.png)
 
 ## Key findings
 - **148 of 215 students (68.84%) were placed.**
